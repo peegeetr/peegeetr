@@ -1,5 +1,4 @@
-## Hi there, I'm Patrick 👋
-
+### Hi there, I'm Patrick 👋
 
 AI Web App Developer | Next.js & Supabase Builder
 
